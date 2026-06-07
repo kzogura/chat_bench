@@ -1,0 +1,136 @@
+
+=== win-ollama/qwen3.5:4b ===
+warmup failed: 404 Client Error: Not Found for url: http://192.168.0.90:11434/api/generate
+
+=== win-ollama/qwen3:14b ===
+warmup failed: 404 Client Error: Not Found for url: http://192.168.0.90:11434/api/generate
+
+=== win-ollama/qwen3.6:27b ===
+warmup failed: 404 Client Error: Not Found for url: http://192.168.0.90:11434/api/generate
+
+=== win-ollama/gemma4:12b ===
+warmup failed: 404 Client Error: Not Found for url: http://192.168.0.90:11434/api/generate
+
+=== mac-ollama/qwen3.5:4b ===
+warmup total=8.61s
+  [merit] run 1: ttft=0.273s, total=6.854s, chars/s=0.0, tokens/s=38.9
+  [merit] run 2: ttft=0.254s, total=6.830s, chars/s=0.0, tokens/s=38.9
+  [merit] run 3: ttft=0.238s, total=6.830s, chars/s=0.0, tokens/s=38.8
+  [haiku] run 1: ttft=0.369s, total=6.963s, chars/s=0.0, tokens/s=38.8
+  [haiku] run 2: ttft=0.266s, total=6.862s, chars/s=0.0, tokens/s=38.8
+  [haiku] run 3: ttft=0.266s, total=6.832s, chars/s=0.0, tokens/s=38.9
+  [long] run 1: ttft=0.348s, total=6.916s, chars/s=0.0, tokens/s=38.9
+  [long] run 2: ttft=0.249s, total=6.823s, chars/s=0.0, tokens/s=39.0
+  [long] run 3: ttft=0.278s, total=6.834s, chars/s=0.0, tokens/s=38.9
+  [python] run 1: ttft=0.447s, total=7.033s, chars/s=0.0, tokens/s=38.9
+  [python] run 2: ttft=0.345s, total=6.857s, chars/s=0.0, tokens/s=38.9
+  [python] run 3: ttft=0.269s, total=6.864s, chars/s=0.0, tokens/s=38.8
+
+=== mac-ollama/qwen3:14b ===
+warmup total=20.45s
+  [merit] run 1: ttft=0.369s, total=18.297s, chars/s=0.0, tokens/s=14.2
+  [merit] run 2: ttft=0.348s, total=18.357s, chars/s=0.0, tokens/s=14.1
+  [merit] run 3: ttft=0.354s, total=18.378s, chars/s=0.0, tokens/s=14.1
+  [haiku] run 1: ttft=0.631s, total=18.689s, chars/s=0.0, tokens/s=14.1
+  [haiku] run 2: ttft=0.355s, total=18.478s, chars/s=0.0, tokens/s=14.0
+  [haiku] run 3: ttft=0.361s, total=18.556s, chars/s=0.0, tokens/s=14.0
+  [long] run 1: ttft=0.634s, total=19.102s, chars/s=0.0, tokens/s=13.8
+  [long] run 2: ttft=0.344s, total=19.432s, chars/s=0.0, tokens/s=13.3
+  [long] run 3: ttft=0.353s, total=19.902s, chars/s=0.0, tokens/s=13.0
+  [python] run 1: ttft=0.775s, total=20.425s, chars/s=0.0, tokens/s=12.9
+  [python] run 2: ttft=0.362s, total=20.144s, chars/s=0.0, tokens/s=12.9
+  [python] run 3: ttft=0.377s, total=20.188s, chars/s=0.0, tokens/s=12.8
+
+=== mac-ollama/qwen3.6:35b-mlx ===
+warmup total=14.75s
+  [merit] run 1: ttft=0.112s, total=6.285s, chars/s=0.0, tokens/s=41.5
+  [merit] run 2: ttft=0.082s, total=6.259s, chars/s=0.0, tokens/s=41.5
+  [merit] run 3: ttft=0.085s, total=6.298s, chars/s=0.0, tokens/s=41.3
+  [haiku] run 1: ttft=0.306s, total=6.506s, chars/s=0.0, tokens/s=41.2
+  [haiku] run 2: ttft=0.126s, total=6.361s, chars/s=0.0, tokens/s=41.1
+  [haiku] run 3: ttft=0.091s, total=6.330s, chars/s=0.0, tokens/s=41.1
+  [long] run 1: ttft=0.335s, total=6.540s, chars/s=0.0, tokens/s=41.0
+  [long] run 2: ttft=0.133s, total=6.388s, chars/s=0.0, tokens/s=41.0
+  [long] run 3: ttft=0.093s, total=6.343s, chars/s=0.0, tokens/s=41.0
+  [python] run 1: ttft=0.349s, total=6.588s, chars/s=0.0, tokens/s=40.9
+  [python] run 2: ttft=0.132s, total=6.391s, chars/s=0.0, tokens/s=40.9
+  [python] run 3: ttft=0.103s, total=6.362s, chars/s=0.0, tokens/s=40.9
+
+=== mac-ollama/gemma4:12b-mlx ===
+warmup total=23.66s
+  [merit] run 1: ttft=n/as, total=19.087s, chars/s=0.0, tokens/s=13.5
+  [merit] run 2: ttft=n/as, total=19.277s, chars/s=0.0, tokens/s=13.4
+  [merit] run 3: ttft=n/as, total=19.123s, chars/s=0.0, tokens/s=13.5
+  [haiku] run 1: ttft=n/as, total=19.538s, chars/s=0.0, tokens/s=13.5
+  [haiku] run 2: ttft=n/as, total=19.192s, chars/s=0.0, tokens/s=13.5
+  [haiku] run 3: ttft=n/as, total=19.192s, chars/s=0.0, tokens/s=13.5
+  [long] run 1: ttft=n/as, total=19.633s, chars/s=0.0, tokens/s=13.5
+  [long] run 2: ttft=n/as, total=18.992s, chars/s=0.0, tokens/s=13.6
+  [long] run 3: ttft=n/as, total=18.972s, chars/s=0.0, tokens/s=13.6
+  [python] run 1: ttft=n/as, total=19.632s, chars/s=0.0, tokens/s=13.5
+  [python] run 2: ttft=n/as, total=18.964s, chars/s=0.0, tokens/s=13.6
+  [python] run 3: ttft=n/as, total=18.987s, chars/s=0.0, tokens/s=13.6
+
+=== win-lmstudio/qwen3-4b ===
+warmup failed: 400 Client Error: Bad Request for url: http://192.168.0.90:1234/v1/chat/completions
+
+=== win-lmstudio/qwen/qwen3-14b ===
+warmup total=77.63s
+  [merit] run 1: ttft=n/as, total=76.531s, chars/s=0.0, tokens/s=3.3
+  [merit] run 2: ttft=n/as, total=76.481s, chars/s=0.0, tokens/s=3.3
+  [merit] run 3: ttft=n/as, total=76.408s, chars/s=0.0, tokens/s=3.4
+  [haiku] run 1: ttft=n/as, total=77.444s, chars/s=0.0, tokens/s=3.3
+  [haiku] run 2: ttft=n/as, total=76.541s, chars/s=0.0, tokens/s=3.3
+  [haiku] run 3: ttft=n/as, total=76.441s, chars/s=0.0, tokens/s=3.3
+  [long] run 1: ttft=n/as, total=77.232s, chars/s=0.0, tokens/s=3.3
+  [long] run 2: ttft=n/as, total=76.536s, chars/s=0.0, tokens/s=3.3
+  [long] run 3: ttft=n/as, total=76.626s, chars/s=0.0, tokens/s=3.3
+  [python] run 1: ttft=n/as, total=77.158s, chars/s=0.0, tokens/s=3.3
+  [python] run 2: ttft=n/as, total=76.595s, chars/s=0.0, tokens/s=3.3
+  [python] run 3: ttft=n/as, total=76.676s, chars/s=0.0, tokens/s=3.3
+
+=== win-lmstudio/qwen/qwen3.6-35b-a3b ===
+warmup total=18.22s
+  [merit] run 1: ttft=n/as, total=16.511s, chars/s=0.0, tokens/s=15.5
+  [merit] run 2: ttft=n/as, total=16.217s, chars/s=0.0, tokens/s=15.8
+  [merit] run 3: ttft=n/as, total=16.386s, chars/s=0.0, tokens/s=15.6
+  [haiku] run 1: ttft=n/as, total=16.483s, chars/s=0.0, tokens/s=15.5
+  [haiku] run 2: ttft=n/as, total=16.811s, chars/s=0.0, tokens/s=15.2
+  [haiku] run 3: ttft=n/as, total=16.875s, chars/s=0.0, tokens/s=15.2
+  [long] run 1: ttft=n/as, total=17.144s, chars/s=0.0, tokens/s=14.9
+  [long] run 2: ttft=n/as, total=16.396s, chars/s=0.0, tokens/s=15.6
+  [long] run 3: ttft=n/as, total=16.540s, chars/s=0.0, tokens/s=15.5
+  [python] run 1: ttft=n/as, total=17.343s, chars/s=0.0, tokens/s=14.8
+  [python] run 2: ttft=n/as, total=16.185s, chars/s=0.0, tokens/s=15.8
+  [python] run 3: ttft=n/as, total=15.987s, chars/s=0.0, tokens/s=16.0
+
+=== win-lmstudio/google/gemma-4-12b-qat ===
+warmup failed: 400 Client Error: Bad Request for url: http://192.168.0.90:1234/v1/chat/completions
+
+
+=== SUMMARY ===
+endpoint       model          prompt     type           ttft     total   chars/s    tok/s
+mac-ollama     qwen3.5:4b     merit      ollama        0.255     6.838       0.0     38.9
+mac-ollama     qwen3.5:4b     haiku      ollama        0.300     6.886       0.0     38.8
+mac-ollama     qwen3.5:4b     long       ollama        0.292     6.858       0.0     38.9
+mac-ollama     qwen3.5:4b     python     ollama        0.354     6.918       0.0     38.9
+mac-ollama     qwen3:14b      merit      ollama        0.357    18.344       0.0     14.1
+mac-ollama     qwen3:14b      haiku      ollama        0.449    18.574       0.0     14.0
+mac-ollama     qwen3:14b      long       ollama        0.444    19.479       0.0     13.4
+mac-ollama     qwen3:14b      python     ollama        0.504    20.252       0.0     12.9
+mac-ollama     qwen3.6:35b-mlx merit      ollama        0.093     6.281       0.0     41.4
+mac-ollama     qwen3.6:35b-mlx haiku      ollama        0.174     6.399       0.0     41.1
+mac-ollama     qwen3.6:35b-mlx long       ollama        0.187     6.423       0.0     41.0
+mac-ollama     qwen3.6:35b-mlx python     ollama        0.195     6.447       0.0     40.9
+mac-ollama     gemma4:12b-mlx merit      ollama          n/a    19.162       0.0     13.5
+mac-ollama     gemma4:12b-mlx haiku      ollama          n/a    19.307       0.0     13.5
+mac-ollama     gemma4:12b-mlx long       ollama          n/a    19.199       0.0     13.6
+mac-ollama     gemma4:12b-mlx python     ollama          n/a    19.194       0.0     13.6
+win-lmstudio   qwen/qwen3-14b merit      lmstudio        n/a    76.473       0.0      3.3
+win-lmstudio   qwen/qwen3-14b haiku      lmstudio        n/a    76.808       0.0      3.3
+win-lmstudio   qwen/qwen3-14b long       lmstudio        n/a    76.798       0.0      3.3
+win-lmstudio   qwen/qwen3-14b python     lmstudio        n/a    76.809       0.0      3.3
+win-lmstudio   qwen/qwen3.6-35b-a3b merit      lmstudio        n/a    16.371       0.0     15.6
+win-lmstudio   qwen/qwen3.6-35b-a3b haiku      lmstudio        n/a    16.723       0.0     15.3
+win-lmstudio   qwen/qwen3.6-35b-a3b long       lmstudio        n/a    16.693       0.0     15.3
+win-lmstudio   qwen/qwen3.6-35b-a3b python     lmstudio        n/a    16.505       0.0     15.5
